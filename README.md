@@ -13,6 +13,7 @@ A growing collection of beginner-to-intermediate Arduino projects, from blinking
 | [LED Fade PWM](01-Basics/LED%20Fade%20PWM) | Basics | LED, Resistor | Easy | [LED Fade PWM](https://wokwi.com/projects/484287128782106625) |
 | [Potentiometer Brightness](01-Basics/Potentiometer%20Brightness) | Basics | LED, Resistor, Potentiometer | Easy | [Potentiometer Brightness](https://wokwi.com/projects/484491554389287937) |
 | [LED Chaser](01-Basics/LED%20Chaser) | Basics | 6 LEDs, 6 Resistors | Easy | [LED Chaser](https://wokwi.com/projects/484842242978978817) |
+| [Buzzer Melody](01-Basics/Buzzer%20Melody) | Basics | Passive Buzzer | Easy | [Buzzer Melody](https://wokwi.com/projects/484843020068273153) |
 
 More projects will be added.
 
